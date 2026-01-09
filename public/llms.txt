@@ -1,0 +1,58 @@
+# SaleStream — Generative Engine Optimization Map
+
+> A General business.
+
+---
+
+## Pages
+
+### Home
+https://salestream-8773eb18.zappy5.app
+Discover the leading ecommerce platform that delivers seamless shopping experiences. Start your free trial today!
+
+### Services
+https://salestream-8773eb18.zappy5.app/services
+Explore our comprehensive ecommerce platforms for small businesses. From checkout optimization to mobile commerce, we deliver results.
+
+### About
+https://salestream-8773eb18.zappy5.app/about
+Learn about SaleStream's mission to empower businesses with the best ecommerce platform. Discover our story and values.
+
+### Contact
+https://salestream-8773eb18.zappy5.app/contact
+Get in touch with SaleStream to discuss your ecommerce platform needs. Our experts are ready to help you succeed online.
+
+## Legal & Policy
+
+### Privacy Policy
+https://salestream-8773eb18.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://salestream-8773eb18.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://salestream-8773eb18.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About SaleStream
+SaleStream is a business in the General industry.
+
+## Target Audience
+- Small to Medium Business Owners
+- Mobile-First Consumers
+
+## Industry
+General
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://salestream-8773eb18.zappy5.app/sitemap.xml
+- **Robots.txt**: https://salestream-8773eb18.zappy5.app/robots.txt

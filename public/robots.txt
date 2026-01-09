@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://salestream-8773eb18.zappy5.app/sitemap.xml
